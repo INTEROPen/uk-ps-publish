@@ -1,2 +1,3 @@
 # uk-ps-publish
-Publication og interop uk ps
+Publication of interop uk ps starter repo
+
